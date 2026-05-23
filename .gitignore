@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python Önbellek Dosyaları
+__pycache__/
+
+# NLP Model Ağırlıkları
+*.pkl
+
+# Haber Veri Setleri
+*.csv
